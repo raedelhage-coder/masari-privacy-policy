@@ -1,42 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Masari Privacy Policy</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: 50px auto;
-      padding: 0 20px;
-      color: #333;
-    }
-    h1, h2 {
-      color: #008080;
-    }
-    a {
-      color: #008080;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masari Privacy Policy</title>
+<style>
+  :root {
+    --green: #2A7F50;
+    --ink: #1F2A24;
+    --muted: #5B6B62;
+    --bg: #F1F8F4;
+    --card: #FFFFFF;
+    --line: #CFE5D8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Roboto, "Segoe UI", -apple-system, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  header {
+    background: var(--green);
+    color: #fff;
+    padding: 28px 20px 26px;
+  }
+  header .wrap { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 1.9rem; line-height: 1.2; font-weight: 700; }
+  header p { margin: 6px 0 0; opacity: 0.9; font-size: 0.95rem; }
+  main {
+    max-width: 720px;
+    margin: 24px auto 40px;
+    padding: 8px 28px 24px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  h2 {
+    color: var(--green);
+    font-size: 1.2rem;
+    margin: 28px 0 6px;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2em; margin: 6px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--green); }
+  a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+  .summary {
+    background: var(--bg);
+    border-left: 4px solid var(--green);
+    padding: 12px 16px;
+    margin: 20px 0 4px;
+    border-radius: 6px;
+  }
+  footer { color: var(--muted); font-size: 0.9rem; margin-top: 28px; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    main { margin: 0; border-radius: 0; border-left: 0; border-right: 0; padding: 4px 18px 20px; }
+    header h1 { font-size: 1.6rem; }
+  }
+</style>
 </head>
 <body>
-  <h1>Privacy Policy for Masari</h1>
-  <p>Effective Date: March 2026</p>
+<header>
+  <div class="wrap">
+    <h1>Privacy Policy for Masari</h1>
+    <p>Masari – Expense &amp; Job Tracker, by ISN Services · Effective date: October 2026</p>
+  </div>
+</header>
 
-  <h2>Information Collection</h2>
-  <p>Masari does not collect any personal information from users. All data you enter, including projects, income, and expenses, is stored <strong>locally on your device</strong>.</p>
+<main>
+  <p class="summary">In short: Masari works offline and keeps your data on your device. We do not collect, receive or sell your data. Data only leaves your device when you choose to back it up, export it or send it yourself, or through your phone's own Google backup.</p>
 
-  <h2>Data Sharing</h2>
-  <p>We do not share your data with any third party, and no information leaves your device.</p>
+  <h2>Information we collect</h2>
+  <p>Masari does not require an account and does not collect personal information. Everything you enter is stored only in the app's private storage on your device, including:</p>
+  <ul>
+    <li>Projects, income, expenses, budgets, categories, suppliers, clients and items.</li>
+    <li>Your optional business profile: business name, address, phone number, email and tax number.</li>
+    <li>Your optional business logo.</li>
+  </ul>
+  <p>We do not have access to this information.</p>
+
+  <h2>Photos</h2>
+  <p>When you choose to add a business logo, Masari opens Android's system photo picker. The app only receives the single image you select. It does not have access to the rest of your photos and does not request photo or storage permissions. The selected image is resized and saved inside the app's database on your device, and is printed on the PDF reports you create.</p>
+
+  <h2>When data leaves your device</h2>
+  <p>Your data leaves your device only in these situations:</p>
+  <ul>
+    <li><strong>Android backup.</strong> If backup is turned on in your phone's settings, Android may automatically back up the app's data to your own Google account. This is managed by Google under Google's privacy policy, and we cannot access these backups.</li>
+    <li><strong>Backups, exports and reports you create.</strong> When you create a backup file, or export an Excel file or PDF report, you choose where to save or share it (for example Google Drive, email or a messaging app). These files are under your control.</li>
+    <li><strong>Feedback you send.</strong> The Send Feedback option opens your email app. If you send the message, we receive your email address and what you write, and use them only to reply to you and improve the app.</li>
+  </ul>
+
+  <h2>Data sharing</h2>
+  <p>We do not sell or share your data with third parties. Masari contains no advertising.</p>
+
+  <h2>Notifications</h2>
+  <p>If you enable notifications, reminders are scheduled locally on your device. No information is sent to a server to deliver them.</p>
+
+  <h2>Links</h2>
+  <p>Some options, such as this privacy policy, open a web page in your browser. Those websites have their own privacy practices.</p>
+
+  <h2>Data retention and deletion</h2>
+  <p>Your data stays on your device until you delete it in the app or uninstall Masari. Uninstalling the app removes its data from your device. Backup files and exports you saved elsewhere remain under your control, and you can delete them at any time. Backups stored in your Google account can be managed in your Google account settings.</p>
+
+  <h2>Security</h2>
+  <p>Your data is kept in the app's private storage, which other apps cannot read. We recommend protecting your device with a screen lock and keeping your backup files in a safe place.</p>
+
+  <h2>Children</h2>
+  <p>Masari is a business app intended for adults. It is not directed at children, and we do not knowingly collect information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy when the app changes. The new version will be published on this page with a new effective date.</p>
 
   <h2>Contact</h2>
-  <p>If you have any questions or concerns about your data, please contact us at: <a href="mailto:info@isnservices.com">info@isnservices.com</a></p>
+  <p>If you have any questions about your privacy or this policy, contact ISN Services at <a href="mailto:info@isnservices.com">info@isnservices.com</a>.</p>
 
-  <h2>Children’s Privacy</h2>
-  <p>Masari is intended for general use. Since the app does not collect personal information, it is safe for all users. If you are under 13, please use the app only with parental supervision.</p>
-
-  <p>Thank you for using Masari!</p>
+  <footer>© ISN Services. Thank you for using Masari.</footer>
+</main>
 </body>
 </html>
